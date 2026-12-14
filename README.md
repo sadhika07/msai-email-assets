@@ -1,0 +1,1 @@
+# msai-email-assets
